@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>фильмы</title>
+  <link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+
+
+
+
+ <header>
+  <h1>big boss</h1>
+  <nav>
+    <a href="#">main</a>
+    <a href="films.html">каталоги</a>
+    <a href="#">новости</a>
+    <a href="#">контакты</a>
+  </nav>
+ </header>
+
+
+
+
+
+ <main>
+      <div class="search-bar">
+        <input type="text" id="search-input" placeholder="поиск фильмов..." oninput="filterMovies()"/>
+      </div>
+      <section class="movies-grid" id="movies-grid">
+        <article class="movie-card"data-title="god father" data-genre="фэнтези" data-year="2001">
+          <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/10703959/ebf237d7-64a3-4b75-98f1-d228d54658e5/600x900" alt="god father" class="movie-poster"/>
+          <div class="movie-info">
+            <h2 class="movie-title">god father</h2>
+            <p class="movie-desc">Крестный отец фильм, 1972, дата выхода трейлеры актеры отзывы описание на Кинопоиске</p>
+            <div class="movie-meta">
+              <span>фэнтези</span><span>2001</span>
+            </div>
+          </div>
+        </article>
+
+
+        <article class="movie-card" data-title="начало" data-genre="триллер" data-year="2010">
+          <img src="https://m.media-amazon.com/images/M/MV5BMjAxMzY3NjcxNF5BMl5BanBnXkFtZTcwNTI5OTM0Mw@@._V1_.jpg" alt="начало" class="movie-poster" />
+          <div class="movie-info"> 
+            <h2 class="movie-title">начало</h2>
+          <p class="movie-desc">Кобб — талантливый вор, лучший из лучших в опасном искусстве извлечения: он крадет ценные секреты из глубин подсознания во время сна, когда человеческий разум наиболее уязвим. Редкие способности Кобба</p>
+        <div class="movie-meta"> <span>триллер</span><span>2010</span>
+        </div>
+      </div>
+        </article>
+
+
+
+        <article class="movie-card" data-title="матрица" data-genre="научная фантастика" data-year="1999">
+          <img src="https://avatars.mds.yandex.net/get-kinopoisk-image/4774061/cf1970bc-3f08-4e0e-a095-2fb57c3aa7c6/220x330" alt="матрица" class="movie-poster" />
+          <div class="movie-info"> 
+            <h2 class="movie-title">матрица</h2>
+          <p class="movie-desc">Матрица» (англ. The Matrix) — научно-фантастический боевик[3][7], поставленный братьями Вачовски по собственному сценарию и спродюсированный Джоэлом Сильвером. Главные роли исполнили Киану Ривз, Лоренс Фишберн, Керри-Энн Мосс и Хьюго Уивин</p>
+        <div class="movie-meta"> <span>триллер</span><span>2010</span>
+        </div>
+      </div>
+        </article>
+
+
+        <article class="movie-card" data-title="интерстеллар" data-genre="драма" data-year="2014">
+          <img src="https://upload.wikimedia.org/wikipedia/ru/thumb/c/c3/Interstellar_2014.jpg/250px-Interstellar_2014.jpg" alt="интерстеллар" class="movie-poster" />
+          <div class="movie-info"> 
+            <h2 class="movie-title">интерстеллар</h2>
+          <p class="movie-desc">«Интерсте́ллар» (англ. Interstellar — «Межзвёздный»[5][6]) — эпическая научная фантастика 2014 года, девятый полнометражный фильм режиссёра Кристофера Нолана, который написал сценарий в соавторстве со своим братом Джонатаном</p>
+        <div class="movie-meta"> <span>триллер</span><span>2010</span>
+        </div>
+      </div>
+        </article>
+        <article class="movie-card" data-title="гнев" data-genre="гнев" data-year="2004">
+          <img src="https://kinogo.inc/uploads/posts/2017-08/1502798483-583048371-gnev.jpg" alt="интерстеллар" class="movie-poster" />
+          <div class="movie-info"> 
+            <h2 class="movie-title">гнев</h2>
+          <p class="movie-desc">Состоятельные жители Мехико в панике: всего за шесть дней в городе пропали 24 человека. Бывшего агента ЦРУ Джона Кризи нанимают телохранителем девятилетней дочери промышленника Сэмюэля Рамоса, Питы Рамос. Поначалу Кризи терпит соседство не по годам развитой девочки, но со временем они становятся друзьями.</p>
+        <div class="movie-meta"> <span>боевик</span><span>2004</span>
+        </div>
+      </div>
+        </article>
+  
+  
+  
+      <article class="movie-card" data-title="легенда" data-genre="драма" data-year="2015">
+        <img src="https://upload.wikimedia.org/wikipedia/ru/0/04/Legend_2015.jpg" alt="легенда" class="movie-poster" />
+        <div class="movie-info"> 
+          <h2 class="movie-title">легенда</h2>
+        <p class="movie-desc">Ронни и Реджи Крэй были для Лондона тем же, чем Аль Капоне и Мейер Лански были для США - избитыми гангстерами, которые в равной степени совмещали незаконные деловые операции с насилием.</p>
+      <div class="movie-meta"> <span>драма</span><span>2015</span>
+      </div>
+    </div>
+      </article>
+      <article class="movie-card" data-title="бойцовкий клуб" data-genre="триллер" data-year="1999">
+        <img src="https://kinogo.ec/uploads/posts/2020-03/1585417678-2089815334.jpg" alt="бойцовкий клуб" class="movie-poster" />
+        <div class="movie-info"> 
+          <h2 class="movie-title">бойцовкий клуб</h2>
+        <p class="movie-desc">Этот фильм рассказывает о молодом человеке, которому надоела его скучная жизнь. Он работает в одной корпорации рядовым клерком. Молодой человек страдает от бессонницы, он даже иногда путает, где реальность, а где может быть сон. </p>
+      <div class="movie-meta"> <span>триллер</span><span>1999</span>
+      </div>
+    </div>
+      </article>
+     
+
+      <article class="movie-card" data-title="дракула" data-genre="ужасы" data-year="2025">
+        <img src="https://kinogo.ec/uploads/mini/minifull/cb2/1754046009-drakula-poster.webp" alt="дракула" class="movie-poster" />
+        <div class="movie-info"> 
+          <h2 class="movie-title">дракула</h2>
+        <p class="movie-desc">Граф Влад II, известный как Дракула, посвятил свою жизнь любви к принцессе Елизавете. Возвратившись домой после победы в войне, проведенной в интересах церкви, он узнает о смерти своей супруги, что становится для него глубоким ударом.</p>
+      <div class="movie-meta"> <span>ужасы</span><span>2025</span>
+      </div>
+    </div>
+      </article>
+     
+
+
+
+
+
+
+
+
+
+      <article class="movie-card" data-title="Пираты Карибского моря: Проклятие Черной жемчужины" data-genre="боевик" data-year="2003">
+        <img src="https://kinogo.ec/uploads/mini/minifull/85e/1585474038-1801432619.webp" alt="Пираты Карибского моря: Проклятие Черной жемчужины" class="movie-poster" />
+        <div class="movie-info"> 
+          <h2 class="movie-title">Пираты Карибского моря: Проклятие Черной жемчужины</h2>
+        <p class="movie-desc">Качество:WEBRip 720
+          KP 8.4
+          IMDB 8.1
+          Капитан Джек Воробей питает глубокую ненависть к капитану Барбоссе, который возглавил мятеж на борту пиратского корабля Воробья "Черная жемчужина" и оставил капитана Джека на необитаемом острове.</p>
+      <div class="movie-meta"> <span>боевик</span><span>2003</span>
+      </div>
+    </div>
+      </article>
+    
+      
+
+      <article class="movie-card" data-title="Джон Уик 4" data-genre="боевик" data-year="2023">
+        <img src="https://kinogo.ec/uploads/mini/minifull/fc1/1731062079-dzhon-uik-4.webp" alt="Джон Уик 4" class="movie-poster" />
+        <div class="movie-info"> 
+          <h2 class="movie-title">Джон Уик 4</h2>
+        <p class="movie-desc">Джон Уик - первоклассный наемник, которому почти ежедневно приходится отстаивать свое право на жизнь. После многих потерь, падений и тяжелых дней Джон пытается восстановить свою репутацию и надеется, что Старейшина согласится принять его обратно</p>
+      <div class="movie-meta"> <span>боевик</span><span>2023</span>
+      </div>
+    </div>
+      </article>
+     
+
+
+
+      <article class="movie-card" data-title="Ущелье " data-genre="мелодрама" data-year="2025">
+        <img src="https://kinogo.ec/uploads/mini/minifull/34f/1741940150-uschele.webp" alt="Ущелье " class="movie-poster" />
+        <div class="movie-info"> 
+          <h2 class="movie-title">Ущелье </h2>
+        <p class="movie-desc">Фантастическая история, разворачивающаяся вокруг пары секретных агентов. Однажды Леви и Драса получают странное задание, вынуждающее их отправиться к таинственному ущелью.</p>
+      <div class="movie-meta"> <span>мелодрама</span><span>2025</span>
+      </div>
+    </div>
+      </article>
+   
+
+
+
+      <article class="movie-card" data-title="Царство небесное" data-genre="боевик" data-year="2005">
+        <img src="https://kinogo.ec/uploads/mini/minifull/49f/1585415717-27497136.webp" alt="Царство небесное" class="movie-poster" />
+        <div class="movie-info"> 
+          <h2 class="movie-title">Царство небесное</h2>
+        <p class="movie-desc">Хрупкий мир воцарился в Иерусалиме в конце XII века после того, как христианский король Балдуин IV объявил о перемирии с великим мусульманским вождем Саладином. Христиане, иудеи и мусульмане могут поклоняться в городе, как им заблагорассудится</p>
+      <div class="movie-meta"> <span>боевик</span><span>2005 </span>
+      </div>
+    </div>
+      </article>
+   
+
+
+
+      <article class="movie-card" data-title="Аватар" data-genre="драма" data-year="2009">
+        <img src="https://kinogo.ec/uploads/mini/minifull/e62/1585513966-1713409363.webp" alt="Аватар" class="movie-poster" />
+        <div class="movie-info"> 
+          <h2 class="movie-title">Аватар</h2>
+        <p class="movie-desc">В недалеком будущем человечество столкнулось с глобальным энергетическим кризисом. Человеку удалось исчерпать природные ресурсы Земли, и RDA (Администрация развития ресурсов)</p>
+      <div class="movie-meta"> <span>драма</span><span>2009</span>
+      </div>
+    </div>
+      </article>
+      
+
+
+
+      <article class="movie-card" data-title="Бегущий в лабиринте" data-genre="фантастика" data-year="2014">
+        <img src="https://kinogo.ec/uploads/mini/minifull/0f1/1585691932-1715402652.webp" alt="Бегущий в лабиринте" class="movie-poster" />
+        <div class="movie-info"> 
+          <h2 class="movie-title">Бегущий в лабиринте</h2>
+        <p class="movie-desc">Поляна - хорошее место, насколько это возможно. Чего здесь нет в водопроводе и кабельном телевидении, так это атмосферы.</p>
+      <div class="movie-meta"> <span>фантастика</span><span>2014</span>
+      </div>
+    </div>
+      </article>
+     
+
+
+      <article class="movie-card" data-title="1+1" data-genre="комедии" data-year="2011">
+        <img src="https://kinogo.ec/uploads/mini/minifull/af9/1585402164-1202531922.webp" alt="1+1" class="movie-poster" />
+        <div class="movie-info"> 
+          <h2 class="movie-title">1+1</h2>
+        <p class="movie-desc">Этот фильм рассказывает о темнокожем парне из низов общества и богатого аристократа. Всю свою жизнь Филипп был активным, пока не случилась беда. Когда он прыгал с парашютом неудачно приземлился.</p>
+      <div class="movie-meta"> <span>комедии</span><span>2011</span>
+      </div>
+    </div>
+      </article>
+      </section>
+      
+      
+      
+
+
+ </main>
+
+ <footer>
+    @ 2025 big boss | контакты: info@kinoportal.ru
+ </footer>
+
+ <script src="script.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  <!-- <footer>
+    <p>@ 2024 фильмы | контакты: 
+    example@mail.ru</p>
+  </footer> -->
+</body>
+</html>
